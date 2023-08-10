@@ -8,8 +8,16 @@ The radio lead for Pole Line Pass is Josh Buhler.
 
 ## 2023 Updates
 
+### August 5, 2023
+
+The race director, spoke with USFS and discussed access to Pole Line Pass and Ant Knolls. They were very understanding and are also interested in our having access to these two aid station locations. They stated that there is current access from the south along the Cummings Parkway road. This access starts from Cascade Springs, goes up to Staton aid station, then north along the ridge (Cummings Parkway), finally to a junction with Snake Creek road above the closure gate in Snake Creek.
+
+
 ### July 28, 2023
 
+Forest Road 85 is currently closed, restricting access to much of  American Fork Canyon and Snake Creek Canyon.  At this time it's impossible to access the Pole Line Pass and Ant Knolls aid station locations.
+
+This closure is due to a road failure just above Tibble fork in American Fork Canyon at an area called "the narrows".  Although this is far away from our aid stations, because of far-flung property gate locations, USFS has closed the road from Tibble Fork in American Fork canyon up and over Pole Line Pass, and then down into Snake Creek canyon (until five miles above Midway).
 
 ### July 17, 2023
 
