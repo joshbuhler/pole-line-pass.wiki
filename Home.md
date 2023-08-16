@@ -8,6 +8,15 @@ The radio lead for Pole Line Pass is Josh Buhler.
 
 ## 2023 Updates
 
+### August 16, 2023
+
+A route to Pole Line Pass is confirmed to be open. The route runs from Stringtown Road in Midway, up Cascade Springs Drive to Cummings Parkway Road, which takes you to Pole Line Pass. You can view the route on [Gaia GPS](https://www.gaiagps.com/map/?loc=14.2/-111.5645/40.5277&pubLink=jod08iE3x8fv2hovMpDUFdOA&trackId=8b321eb3-9644-4156-b743-e2c79efe6000), or download the [GPX file](https://github.com/joshbuhler/pole-line-pass/blob/develop/_resources/_wiki/Stringtown-Road-to-Pole-Line-Pass-GPX.gpx).
+
+### August 6, 2023
+
+The race organizers provide a "thank you" item to each volunteer. You can receive either a t-shirt with long or short sleeves, a hat, or a belt buckle. Radio folks will receive a "COMMUNICATIONS" buckle. You can get one of these three items. Just let Josh know by September 1 what you would like, and if it's a shirt, what size.
+
+
 ### August 5, 2023
 
 The race director, spoke with USFS and discussed access to Pole Line Pass and Ant Knolls. They were very understanding and are also interested in our having access to these two aid station locations. They stated that there is current access from the south along the Cummings Parkway road. This access starts from Cascade Springs, goes up to Staton aid station, then north along the ridge (Cummings Parkway), finally to a junction with Snake Creek road above the closure gate in Snake Creek.
