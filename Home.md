@@ -8,6 +8,10 @@ The radio lead for Pole Line Pass is Josh Buhler.
 
 ## 2023 Updates
 
+### August 23, 2023
+
+We got an update from the race organizers that the gate has been opened, and the road to Pole Line is now open, without needing to go up from Cummings Parkway.
+
 ### August 16, 2023
 
 A route to Pole Line Pass is confirmed to be open. The route runs from Stringtown Road in Midway, up Cascade Springs Drive to Cummings Parkway Road, which takes you to Pole Line Pass. You can view the route on [Gaia GPS](https://www.gaiagps.com/map/?loc=14.2/-111.5645/40.5277&pubLink=jod08iE3x8fv2hovMpDUFdOA&trackId=8b321eb3-9644-4156-b743-e2c79efe6000), or download the [GPX file](https://github.com/joshbuhler/pole-line-pass/blob/develop/_resources/_wiki/Stringtown-Road-to-Pole-Line-Pass-GPX.gpx).
