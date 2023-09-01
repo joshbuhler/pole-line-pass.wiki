@@ -12,7 +12,7 @@ The radio lead for Pole Line Pass is Josh Buhler.
 
 One of the race organizers drove up to check out the road one more time, and while the gate has been opened, it's just been closed closer to the washout. As a result, the only actual access to Pole Line is from the east. If you normally travel up through American Fork Canyon, plan accordingly.
 
-
+![roadClosed_01](https://github.com/joshbuhler/pole-line-pass/assets/87363/58cb4e6e-bfd0-4728-8bf8-22f3fefb69a7)
 
 ### August 23, 2023
 
