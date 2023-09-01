@@ -8,9 +8,15 @@ The radio lead for Pole Line Pass is Josh Buhler.
 
 ## 2023 Updates
 
+### August 29, 2023
+
+One of the race organizers drove up to check out the road one more time, and while the gate has been opened, it's just been closed closer to the washout. As a result, the only actual access to Pole Line is from the east. If you normally travel up through American Fork Canyon, plan accordingly.
+
+
+
 ### August 23, 2023
 
-We got an update from the race organizers that the gate has been opened, and the road to Pole Line is now open, without needing to go up from Cummings Parkway.
+~We got an update from the race organizers that the gate has been opened, and the road to Pole Line is now open, without needing to go up from Cummings Parkway.~
 
 ### August 16, 2023
 
